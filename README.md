@@ -13,8 +13,7 @@
 > Independent community project. Not affiliated with DeepSeek.
 
 ```bash
-npx hcb-cli check dsh-auto-review
-# or from source
+# hcb-cli is not published to npm; run it from a clone of this repository.
 node bin/hcb.mjs check dsh-auto-review
 ```
 
@@ -22,4 +21,4 @@ Output: declared range, compatibility vs latest host, ENTRY/FLOW/BOOST, risk, ga
 
 ## Status
 
-Experimental. The canonical data is [dsh-compat-baseline](https://github.com/PerryLink/hcb). This CLI is not published to npm yet.
+Experimental. The canonical data is [dsh-compat-baseline](https://github.com/PerryLink/hcb). This CLI is not published to npm.
